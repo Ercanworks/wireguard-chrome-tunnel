@@ -19,6 +19,10 @@ system route is created.
   country, and **✕** also removes the profile from your Proton account.
 - WebRTC IP leaks are blocked while the tunnel is up.
 
+> **Unofficial.** This project is not affiliated with or endorsed by Proton AG or the
+> WireGuard project. The location picker uses Proton VPN's undocumented account API
+> through your signed-in browser session, so it may stop working if Proton changes it.
+
 ## Installation
 
 1. Python 3.11+ and the dependencies: `pip install -r requirements.txt`
